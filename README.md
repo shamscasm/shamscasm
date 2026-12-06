@@ -18,6 +18,20 @@
   <a href="mailto:shamskhanjla@gmail.com"><strong>Email</strong></a>
 </p>
 
+## Contribution city
+
+Every tower is a real day of shipping. Height follows contribution intensity across the rolling 53-week GitHub record.
+
+<div align="center">
+  <a href="https://github.com/shamscasm?tab=repositories">
+    <img src="assets/github-contribution-city-visual.webp" alt="Isometric contribution city generated from Shams Khan's GitHub contribution data" width="100%">
+  </a>
+</div>
+
+<p align="center">
+  <strong>8,806 contributions</strong> · <strong>179 active days</strong> · <strong>274 contributions on the busiest day</strong>
+</p>
+
 ## Production proof
 
 | Proof | What it means |
@@ -83,20 +97,6 @@ The hard part is not generation. The hard part is the production control loop ar
 
 
 <div align="center"><img src="assets/github-neon-divider.webp" width="100%" alt=""></div>
-
-## Contribution city
-
-Every tower is a real day of shipping. Height follows contribution intensity across the rolling 53-week GitHub record.
-
-<div align="center">
-  <a href="https://github.com/shamscasm?tab=repositories">
-    <img src="assets/github-contribution-city-visual.webp" alt="Isometric contribution city generated from Shams Khan's GitHub contribution data" width="100%">
-  </a>
-</div>
-
-<p align="center">
-  <strong>8,806 contributions</strong> · <strong>179 active days</strong> · <strong>274 contributions on the busiest day</strong>
-</p>
 
 ## Systems I built or architected
 
