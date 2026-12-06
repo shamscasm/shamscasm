@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://shamscasm.com/">
-    <img src="assets/github-hero-neon.webp" alt="Shams Khan builds AI systems that do real operational work" width="100%">
+    <img src="assets/github-hero-neon.webp" alt="Shams Khan builds AI systems that run in production" width="100%">
   </a>
 </div>
 
@@ -37,17 +37,60 @@ The hard part is not generation. The hard part is the production control loop ar
 
 **Open:** [LynxUp product](https://lynxup.ai) / [full case study](https://shamscasm.com/#case-lynxup) / [VibeSet](https://vibeset.ca)
 
-<div align="center">
-  <a href="https://shamscasm.com/#work">
-    <img src="assets/github-systems-production.webp" alt="Production systems evidence panel showing LynxUp, WellCare and product interfaces" width="100%">
-  </a>
-</div>
+## Production systems, shown as artifacts
+
+<table>
+  <tr>
+    <td width="55%" valign="top">
+      <a href="https://shamscasm.com/#case-lynxup"><img src="assets/img/lynxup-dashboard.webp" alt="LynxUp operating dashboard" width="100%"></a>
+    </td>
+    <td valign="top">
+      <h3>LynxUp operating system</h3>
+      <p>Founder-led agentic marketing infrastructure with paid pilot users, Brand Brain memory, approval loops, multi-channel publishing, evaluation rubrics and cost observability.</p>
+      <ul>
+        <li>22 paid pilot users</li>
+        <li>95 validation interviews</li>
+        <li>5+ publishing channels</li>
+        <li>Production control loop, not a prompt wrapper</li>
+      </ul>
+      <p><a href="https://lynxup.ai"><strong>Open LynxUp</strong></a> / <a href="https://shamscasm.com/#case-lynxup">Read the case study</a></p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://lynxup.ai"><img src="assets/img/artifact-lynxup-output.webp" alt="LynxUp campaign output" width="100%"></a>
+      <strong>Campaign output</strong><br>
+      Generated, reviewed, scheduled and learned from inside the LynxUp loop.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://shamscasm.com/#case-wellcare"><img src="assets/img/artifact-wellcare.webp" alt="WellCare exploded prototype" width="100%"></a>
+      <strong>WellCare prototype</strong><br>
+      Award-winning assistive wheelchair concept with published research and hardware iteration.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://shamscasm.com/#case-urent"><img src="assets/img/artifact-urent.webp" alt="Urent marketplace interface" width="100%"></a>
+      <strong>Urent marketplace</strong><br>
+      Product engineering across marketplace workflows, interface design and operating logic.
+    </td>
+  </tr>
+</table>
+
+## Contribution city
+
+Every tower is a real day of shipping. Height follows contribution intensity across the rolling 53-week GitHub record.
 
 <div align="center">
   <a href="https://github.com/shamscasm?tab=repositories">
-    <img src="assets/github-contribution-city.webp" alt="Contribution city visualizing 8,806 GitHub contributions in the last year" width="100%">
+    <img src="assets/github-contribution-city-visual.webp" alt="Isometric contribution city generated from Shams Khan's GitHub contribution data" width="100%">
   </a>
 </div>
+
+<p align="center">
+  <strong>8,806 contributions</strong> · <strong>179 active days</strong> · <strong>274 contributions on the busiest day</strong>
+</p>
 
 ## Systems I built or architected
 
@@ -60,25 +103,49 @@ The hard part is not generation. The hard part is the production control loop ar
 | [openWhoop](https://github.com/Vibeset-Technology-Incorporated/openWhoop) | Open-source reverse-engineering work for Whoop-style health data access |
 | [Portfolio](https://shamscasm.com/) | Hand-built evidence-led interactive portfolio with product visuals, papers, awards and talks |
 
-<div align="center">
-  <a href="https://scholar.google.com/citations?user=NQxQfMgAAAAJ&hl=en">
-    <img src="assets/github-research-wall.webp" alt="Research evidence wall with Google Scholar and selected publication artifacts" width="100%">
-  </a>
-</div>
-
 ## Published research artifacts
 
 <p>
-  <a href="https://scholar.google.com/citations?user=NQxQfMgAAAAJ&hl=en"><img align="absmiddle" src="assets/icons/google-scholar.svg" width="22" alt="Google Scholar"> <strong>Full Google Scholar profile</strong></a>
+  <a href="https://scholar.google.com/citations?user=NQxQfMgAAAAJ&hl=en"><img align="absmiddle" src="assets/icons/google-scholar.svg" width="22" alt="Google Scholar"> <strong>Open the full Google Scholar profile</strong></a>
 </p>
 
-| Venue | Paper artifact |
-| --- | --- |
-| <img align="absmiddle" src="assets/icons/mdpi.svg" width="24" alt="MDPI"> **MDPI Applied Sciences** | [**A Novel Modular Framework for Secure and Scalable Remote Health Monitoring: RHMS**](https://doi.org/10.3390/app152312623), first author, 2025 |
-| <img align="absmiddle" src="assets/icons/ieee.svg" width="24" alt="IEEE"> **IEEE CCECE** | [**Secure and Scalable Digital Health Framework with Blockchain and Software Design Principles**](https://doi.org/10.1109/ccece64018.2025.11364355), first author, 2025 |
-| <img align="absmiddle" src="assets/icons/cmbes.svg" width="24" alt="CMBES"> **CMBES Proceedings** | [**An Automated Online Recommender System for Stroke Risk Assessment**](https://proceedings.cmbes.ca/index.php/proceedings/article/view/1051), first author, Best Paper recognition |
-| <img align="absmiddle" src="assets/icons/springer.svg" width="24" alt="Springer"> **Journal of Medical and Biological Engineering** | [**A Smart Recommender System for Stroke Risk Assessment with an Integrated Strokebot**](https://doi.org/10.1007/s40846-024-00922-3), co-author, 2024 |
-| <img align="absmiddle" src="assets/icons/cmbes.svg" width="24" alt="CMBES"> **CMBES Proceedings** | [**A Smart Recommender System to Stratify Heart Attack Risk**](https://proceedings.cmbes.ca/index.php/proceedings/article/view/1192), co-author, 2024 |
+<table>
+  <tr>
+    <td width="118" valign="top"><a href="https://doi.org/10.3390/app152312623"><img src="assets/img/thumb-paper-rhms.webp" alt="RHMS paper first page" width="110"></a></td>
+    <td valign="top">
+      <img align="absmiddle" src="assets/icons/mdpi.svg" width="20" alt="MDPI"> <strong><a href="https://doi.org/10.3390/app152312623">A Novel Modular Framework for Secure and Scalable Remote Health Monitoring: RHMS</a></strong><br>
+      First author, MDPI Applied Sciences, 2025. Secure remote health monitoring architecture across MQTT, FHIR, HL7, auditability and scale.
+    </td>
+  </tr>
+  <tr>
+    <td width="118" valign="top"><a href="https://doi.org/10.1109/ccece64018.2025.11364355"><img src="assets/img/thumb-paper-ccece.webp" alt="IEEE CCECE poster evidence" width="110"></a></td>
+    <td valign="top">
+      <img align="absmiddle" src="assets/icons/ieee.svg" width="20" alt="IEEE"> <strong><a href="https://doi.org/10.1109/ccece64018.2025.11364355">Secure and Scalable Digital Health Framework with Blockchain and Software Design Principles</a></strong><br>
+      First author, IEEE CCECE, 2025. Digital health architecture and implementation constraints.
+    </td>
+  </tr>
+  <tr>
+    <td width="118" valign="top"><a href="https://proceedings.cmbes.ca/index.php/proceedings/article/view/1051"><img src="assets/img/thumb-paper-stroke.webp" alt="Stroke risk paper first page" width="110"></a></td>
+    <td valign="top">
+      <img align="absmiddle" src="assets/icons/cmbes.svg" width="20" alt="CMBES"> <strong><a href="https://proceedings.cmbes.ca/index.php/proceedings/article/view/1051">An Automated Online Recommender System for Stroke Risk Assessment</a></strong><br>
+      First author, CMBES Proceedings. Best Paper recognition.
+    </td>
+  </tr>
+  <tr>
+    <td width="118" valign="top"><a href="https://doi.org/10.1007/s40846-024-00922-3"><img src="assets/img/thumb-paper-strokebot.webp" alt="Strokebot paper first page" width="110"></a></td>
+    <td valign="top">
+      <img align="absmiddle" src="assets/icons/springer.svg" width="20" alt="Springer"> <strong><a href="https://doi.org/10.1007/s40846-024-00922-3">A Smart Recommender System for Stroke Risk Assessment with an Integrated Strokebot</a></strong><br>
+      Co-author, Journal of Medical and Biological Engineering, 2024.
+    </td>
+  </tr>
+  <tr>
+    <td width="118" valign="top"><a href="https://proceedings.cmbes.ca/index.php/proceedings/article/view/1192"><img src="assets/img/thumb-paper-heart.webp" alt="Heart attack risk paper first page" width="110"></a></td>
+    <td valign="top">
+      <img align="absmiddle" src="assets/icons/cmbes.svg" width="20" alt="CMBES"> <strong><a href="https://proceedings.cmbes.ca/index.php/proceedings/article/view/1192">A Smart Recommender System to Stratify Heart Attack Risk</a></strong><br>
+      Co-author, CMBES Proceedings, 2024.
+    </td>
+  </tr>
+</table>
 
 ## Technical lanes
 
