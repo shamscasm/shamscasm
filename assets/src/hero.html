@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(../fonts/anton-400-latin.woff2) format('woff2')}
+@font-face{font-family:Archivo;src:url(../fonts/archivo-latin.woff2) format('woff2')}
+@font-face{font-family:Mono;src:url(../fonts/ibm-plex-mono-600-latin.woff2) format('woff2')}
+*{box-sizing:border-box}body{margin:0;width:1500px;height:560px;overflow:hidden;background:#05020d;font-family:Archivo,sans-serif;color:#f6fbff}
+.hero{position:relative;width:1500px;height:560px;padding:54px 64px;overflow:hidden;background:
+radial-gradient(circle at 8% 10%,rgba(0,245,255,.34),transparent 28%),
+radial-gradient(circle at 48% 112%,rgba(255,42,133,.31),transparent 36%),
+radial-gradient(circle at 89% 19%,rgba(255,176,0,.29),transparent 28%),
+linear-gradient(115deg,#05020d 0%,#08172a 42%,#160722 72%,#05020d 100%)}
+.hero:before{content:"";position:absolute;inset:-40px;background:linear-gradient(rgba(0,245,255,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,42,133,.07) 1px,transparent 1px);background-size:48px 48px;transform:rotate(-4deg) scale(1.1);mask-image:radial-gradient(circle at 45% 48%,black,transparent 76%)}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 5px);mix-blend-mode:screen;opacity:.42}
+.aurora{position:absolute;border-radius:999px;filter:blur(34px);opacity:.78}.a1{width:620px;height:180px;left:-100px;top:390px;background:#00e8ff;transform:rotate(-13deg)}.a2{width:580px;height:180px;right:40px;top:-60px;background:#ff2a85;transform:rotate(-15deg)}.a3{width:420px;height:150px;right:250px;bottom:-80px;background:#ffb000;transform:rotate(10deg)}
+.identity{position:relative;z-index:2;color:#56f0ff;font:600 18px Mono;letter-spacing:2.4px;margin:0 0 14px}.identity b{color:#ffcf33;font-weight:600}
+h1{position:relative;z-index:2;margin:0;max-width:860px;font:400 90px/.86 Anton;text-transform:uppercase;letter-spacing:-1.5px;color:#f8fbff;text-shadow:0 10px 42px rgba(0,0,0,.5)}
+h1 > span{display:block;color:#53edff}.hilight{color:#ffb000}
+.sub{position:relative;z-index:2;width:780px;margin-top:18px;color:#d8ecf3;font-size:19px;line-height:1.32}.sub strong{color:#fff}
+.metrics{position:absolute;z-index:3;left:64px;bottom:28px;display:grid;grid-template-columns:repeat(4,auto);gap:12px}.metric{position:relative;padding:15px 18px 13px;border:1px solid rgba(113,240,255,.58);background:rgba(3,13,27,.78);box-shadow:0 14px 34px rgba(0,0,0,.34),inset 0 0 24px rgba(0,232,255,.08)}.metric:nth-child(2){border-color:rgba(255,42,133,.62)}.metric:nth-child(3){border-color:rgba(255,176,0,.62)}.metric strong{display:block;font:400 35px/1 Anton;color:#fff}.metric span{display:block;margin-top:6px;color:#8defff;font:600 10px Mono;text-transform:uppercase;letter-spacing:1.5px}.metric:nth-child(2) span{color:#ff7db3}.metric:nth-child(3) span{color:#ffd36b}
+.portrait-zone{position:absolute;right:58px;top:34px;width:440px;height:492px;z-index:2}.ring{position:absolute;right:18px;top:28px;width:390px;height:390px;border:1px solid rgba(83,237,255,.55);border-radius:50%;box-shadow:0 0 55px rgba(0,232,255,.18),inset 0 0 45px rgba(255,42,133,.1)}.ring:before{content:"";position:absolute;inset:28px;border:1px dashed rgba(255,207,51,.5);border-radius:50%;transform:rotate(12deg)}.ring:after{content:"";position:absolute;left:35px;top:66px;width:22px;height:22px;border-radius:50%;background:#ff2a85;box-shadow:0 0 28px #ff2a85}
+.print{position:absolute;right:44px;top:48px;width:330px;height:410px;padding:12px 12px 46px;background:#fff8e6;transform:rotate(4deg);box-shadow:20px 30px 70px rgba(0,0,0,.58),0 0 34px rgba(0,232,255,.13)}.print:before{content:"";position:absolute;left:50%;top:-18px;width:135px;height:31px;background:rgba(255,219,106,.82);transform:translateX(-50%) rotate(-4deg);box-shadow:0 3px 8px rgba(0,0,0,.18)}.print img{width:100%;height:100%;object-fit:cover;object-position:center 20%;filter:saturate(1.1) contrast(1.1) brightness(.95)}.print:after{content:"FOUNDER / ENGINEER / RESEARCHER";position:absolute;left:14px;bottom:13px;color:#321d07;font:600 11px Mono;letter-spacing:1.3px}
+.badge{position:absolute;right:355px;top:90px;width:178px;padding:18px;background:#061525;border:1px solid rgba(83,237,255,.6);transform:rotate(-7deg);box-shadow:0 20px 45px rgba(0,0,0,.44),0 0 28px rgba(0,232,255,.15)}.badge b{display:block;color:#53edff;font:400 70px/.9 Anton}.badge span{display:block;margin-top:10px;color:#f5fbff;font:600 12px/1.45 Mono;text-transform:uppercase;letter-spacing:1.2px}
+.scanline{position:absolute;right:12px;top:120px;width:420px;height:2px;background:linear-gradient(90deg,transparent,#53edff,#ff2a85,transparent);filter:drop-shadow(0 0 9px #53edff);opacity:.75}.caption{position:absolute;right:78px;bottom:25px;color:#9ceeff;font:600 11px Mono;text-transform:uppercase;letter-spacing:1.5px;transform:rotate(4deg)}
+</style></head><body><div class="hero"><i class="aurora a1"></i><i class="aurora a2"></i><i class="aurora a3"></i>
+<div class="identity">@shamscasm <b>/ production ai systems</b></div>
+<h1>I build AI <span>that runs in</span><span>production<span class="hilight">.</span></span></h1>
+<div class="sub">Architected agents, voice systems, automation and digital health infrastructure used in real operations. <strong>Paid pilots, published research and production metrics back the claim.</strong></div>
+<div class="metrics"><div class="metric"><strong>22</strong><span>paid pilot users</span></div><div class="metric"><strong>1K+</strong><span>calls / month</span></div><div class="metric"><strong>5</strong><span>selected papers</span></div><div class="metric"><strong>$12.5K</strong><span>prize money</span></div></div>
+<div class="portrait-zone"><div class="ring"></div><div class="scanline"></div><div class="badge"><b>3x</b><span>best paper, pitch and first place evidence</span></div><div class="print"><img src="../img/shams-portrait.webp" alt=""></div><div class="caption">evidence first / shamscasm.com</div></div>
+</div></body></html>
