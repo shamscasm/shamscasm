@@ -28,6 +28,12 @@ Every tower is a real day of shipping. Height follows contribution intensity acr
   </a>
 </div>
 
+<div align="center">
+  <a href="https://github.com/shamscasm?tab=repositories">
+    <img src="assets/github-contribution-heatmap.svg" alt="GitHub contribution heatmap for the same rolling contribution period" width="84%">
+  </a>
+</div>
+
 <p align="center">
   <strong>8,806 contributions</strong> · <strong>179 active days</strong> · <strong>274 contributions on the busiest day</strong>
 </p>
