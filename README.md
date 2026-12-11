@@ -1,16 +1,16 @@
 <div align="center">
-  <a href="https://shamscasm.com/">
-    <img src="assets/github-hero-neon.webp" alt="Shams Khan builds AI systems that run in production" width="100%">
-  </a>
-</div>
-
-<div align="center">
   <a href="https://shamscasm.com/"><img src="assets/quicklinks/portfolio.svg" alt="Portfolio" height="46"></a>
   <a href="https://shamscasm.com/assets/shams-khan-resume.pdf"><img src="assets/quicklinks/resume.svg" alt="Resume" height="46"></a>
   <a href="https://scholar.google.com/citations?user=NQxQfMgAAAAJ&hl=en"><img src="assets/quicklinks/scholar.svg" alt="Google Scholar" height="46"></a>
   <a href="https://www.linkedin.com/in/shamscasm/"><img src="assets/quicklinks/linkedin.svg" alt="LinkedIn" height="46"></a>
   <a href="https://github.com/shamscasm?tab=repositories"><img src="assets/quicklinks/github.svg" alt="GitHub repositories" height="46"></a>
   <a href="mailto:shamskhanjla@gmail.com"><img src="assets/quicklinks/email.svg" alt="Email" height="46"></a>
+</div>
+
+<div align="center">
+  <a href="https://shamscasm.com/">
+    <img src="assets/github-hero-neon.webp" alt="Shams Khan builds AI systems that run in production" width="100%">
+  </a>
 </div>
 
 <h2 align="center">Built and architected real systems in production.</h2>
