@@ -1,10 +1,10 @@
 <div align="center">
-  <a href="https://shamscasm.com/"><img src="assets/quicklinks/darkroom-portfolio.svg" alt="Portfolio" height="46"></a>
-  <a href="https://shamscasm.com/assets/shams-khan-resume.pdf"><img src="assets/quicklinks/darkroom-resume.svg" alt="Resume" height="46"></a>
-  <a href="https://scholar.google.com/citations?user=NQxQfMgAAAAJ&hl=en"><img src="assets/quicklinks/darkroom-scholar.svg" alt="Google Scholar" height="46"></a>
-  <a href="https://www.linkedin.com/in/shamscasm/"><img src="assets/quicklinks/darkroom-linkedin.svg" alt="LinkedIn" height="46"></a>
-  <a href="https://github.com/shamscasm?tab=repositories"><img src="assets/quicklinks/darkroom-github.svg" alt="GitHub repositories" height="46"></a>
-  <a href="mailto:shamskhanjla@gmail.com"><img src="assets/quicklinks/darkroom-email.svg" alt="Email" height="46"></a>
+  <a href="https://shamscasm.com/"><img src="assets/quicklinks/darkroom-compact-portfolio.svg" alt="Portfolio" height="46"></a>
+  <a href="https://shamscasm.com/assets/shams-khan-resume.pdf"><img src="assets/quicklinks/darkroom-compact-resume.svg" alt="Resume" height="46"></a>
+  <a href="https://scholar.google.com/citations?user=NQxQfMgAAAAJ&hl=en"><img src="assets/quicklinks/darkroom-compact-scholar.svg" alt="Google Scholar" height="46"></a>
+  <a href="https://www.linkedin.com/in/shamscasm/"><img src="assets/quicklinks/darkroom-compact-linkedin.svg" alt="LinkedIn" height="46"></a>
+  <a href="https://github.com/shamscasm?tab=repositories"><img src="assets/quicklinks/darkroom-compact-github.svg" alt="GitHub repositories" height="46"></a>
+  <a href="mailto:shamskhanjla@gmail.com"><img src="assets/quicklinks/darkroom-compact-email.svg" alt="Email" height="46"></a>
 </div>
 
 <div align="center">
