@@ -9,7 +9,10 @@
 
 <div align="center">
   <a href="https://shamscasm.com/">
-    <img src="assets/github-hero-neon.webp" alt="Shams Khan builds AI systems that run in production" width="100%">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/github-hero-darkroom-mobile.webp">
+      <img src="assets/github-hero-darkroom.webp" alt="Shams Khan builds AI systems that run in production" width="100%">
+    </picture>
   </a>
 </div>
 
@@ -25,7 +28,7 @@ Every tower is a real day of shipping. Height follows contribution intensity acr
 
 <div align="center">
   <a href="https://github.com/shamscasm?tab=repositories">
-    <img src="assets/github-contribution-city-visual.webp" alt="Isometric contribution city generated from Shams Khan's GitHub contribution data" width="100%">
+    <img src="assets/github-contribution-city-darkroom.webp" alt="Isometric contribution city generated from Shams Khan's GitHub contribution data" width="100%">
   </a>
 </div>
 
@@ -36,7 +39,7 @@ Every tower is a real day of shipping. Height follows contribution intensity acr
 </div>
 
 <p align="center">
-  <strong>8,806 contributions</strong> · <strong>179 active days</strong> · <strong>274 contributions on the busiest day</strong>
+  <strong>9,110 contributions</strong> · <strong>188 active days</strong> · <strong>274 contributions on the busiest day</strong>
 </p>
 
 ## Production proof
@@ -46,7 +49,7 @@ Every tower is a real day of shipping. Height follows contribution intensity acr
 | **22 paid pilot users** | LynxUp pilot traction for the agentic marketing system I founded and architected |
 | **1,000+ calls per month** | Production voice receptionist operations answering real business calls |
 | **500 concurrent 1 Hz streams** | RHMS remote health monitoring architecture validated under load |
-| **8,806 contributions** | Rolling GitHub contribution record, visualized below as a contribution city |
+| **9,110 contributions** | Rolling GitHub contribution record, visualized as a contribution city |
 | **Published research** | First-author and co-author papers across digital health, monitoring and recommender systems |
 | **$12.5k prize money** | Wolves Den first place and audience award for WellCare |
 
@@ -59,7 +62,7 @@ The hard part is not generation. The hard part is the production control loop ar
 **Open:** [LynxUp product](https://lynxup.ai) / [full case study](https://shamscasm.com/#case-lynxup) / [VibeSet](https://vibeset.ca)
 
 
-<div align="center"><img src="assets/github-neon-divider.webp" width="100%" alt=""></div>
+<div align="center"><img src="assets/github-darkroom-divider.svg" width="100%" alt=""></div>
 
 ## Production systems, shown as artifacts
 
@@ -103,7 +106,7 @@ The hard part is not generation. The hard part is the production control loop ar
 </table>
 
 
-<div align="center"><img src="assets/github-neon-divider.webp" width="100%" alt=""></div>
+<div align="center"><img src="assets/github-darkroom-divider.svg" width="100%" alt=""></div>
 
 ## Systems I built or architected
 
@@ -117,7 +120,7 @@ The hard part is not generation. The hard part is the production control loop ar
 | [Portfolio](https://shamscasm.com/) | Hand-built evidence-led interactive portfolio with product visuals, papers, awards and talks |
 
 
-<div align="center"><img src="assets/github-neon-divider.webp" width="100%" alt=""></div>
+<div align="center"><img src="assets/github-darkroom-divider.svg" width="100%" alt=""></div>
 
 ## Published research artifacts
 
