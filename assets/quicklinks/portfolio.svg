@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="138" height="46" viewBox="0 0 138 46" role="img" aria-label="Portfolio">
-<rect x="1" y="1" width="136" height="44" fill="#080503" stroke="#ffae00" stroke-opacity=".58" stroke-width="1.5"/>
-<rect x="4" y="4" width="130" height="38" fill="#130b05" fill-opacity=".72"/>
-<g transform="translate(13 12) scale(.92)"><g fill="none" stroke="#d6b56a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="m6 16 4.2-5.2 3 3.6 2.1-2.4 2.7 4"/><circle cx="9" cy="8" r="1.4" fill="#d6b56a" stroke="none"/></g></g>
-<text x="77.0" y="28" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.1" fill="#d6b56a">PORTFOLIO</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="46" viewBox="0 0 112 46" role="img" aria-label="Portfolio">
+<rect x="1" y="1" width="110" height="44" fill="#080503" stroke="#ffae00" stroke-opacity=".58" stroke-width="1.5"/>
+<rect x="4" y="4" width="104" height="38" fill="#130b05" fill-opacity=".72"/>
+<g transform="translate(10 12) scale(.92)"><g fill="none" stroke="#d6b56a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="m6 16 4.2-5.2 3 3.6 2.1-2.4 2.7 4"/><circle cx="9" cy="8" r="1.4" fill="#d6b56a" stroke="none"/></g></g>
+<text x="63.0" y="28" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing=".75" fill="#d6b56a">PORTFOLIO</text>
 </svg>

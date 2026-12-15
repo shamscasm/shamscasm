@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="126" height="46" viewBox="0 0 126 46" role="img" aria-label="Scholar">
-<rect x="1" y="1" width="124" height="44" fill="#080503" stroke="#ffae00" stroke-opacity=".58" stroke-width="1.5"/>
-<rect x="4" y="4" width="118" height="38" fill="#130b05" fill-opacity=".72"/>
-<g transform="translate(13 12) scale(.92)"><path fill="#d6b56a" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></g>
-<text x="71.0" y="28" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.1" fill="#d6b56a">SCHOLAR</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="46" viewBox="0 0 104 46" role="img" aria-label="Scholar">
+<rect x="1" y="1" width="102" height="44" fill="#080503" stroke="#ffae00" stroke-opacity=".58" stroke-width="1.5"/>
+<rect x="4" y="4" width="96" height="38" fill="#130b05" fill-opacity=".72"/>
+<g transform="translate(10 12) scale(.92)"><path fill="#d6b56a" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></g>
+<text x="59.0" y="28" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700" letter-spacing=".75" fill="#d6b56a">SCHOLAR</text>
 </svg>
